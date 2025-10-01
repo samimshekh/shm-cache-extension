@@ -1,5 +1,4 @@
 # LRU + Hash Table based Shared Memory Cache
-
 ---
 
 # Setup
